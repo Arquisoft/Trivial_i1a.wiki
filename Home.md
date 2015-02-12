@@ -2,11 +2,11 @@
 
 ## Participants
 
-*ainhoaLonPe
-*Daniel-Gonzalez
-*edgarherrero
-*Mario-german
-*pradastur
+* ainhoaLonPe
+* Daniel-Gonzalez
+* edgarherrero
+* Mario-german
+* pradastur
 
 ## Author: Mario
 
