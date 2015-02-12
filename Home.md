@@ -2,7 +2,11 @@
 
 ## Participants
 
-all members
+*ainhoaLonPe
+*Daniel-Gonzalez
+*edgarherrero
+*Mario-german
+*pradastur
 
 ## Author: Mario
 
