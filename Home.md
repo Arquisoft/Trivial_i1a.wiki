@@ -7,6 +7,7 @@
 * edgarherrero
 * Mario-german
 * pradastur
+* erik12
 
 ## Author: Mario
 
