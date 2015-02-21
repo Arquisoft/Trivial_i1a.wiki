@@ -23,7 +23,7 @@
        They are the ones in charge of developing future trivia game that will use 
        the architecture developed by Trivial Development team as a help in the 
        process.  
-        Some of their objectives are:
+       Some of their objectives are:
          * Use that architecture to facilitate the development of new versions of 
            the game.
          * Finding the best technological alternatives to implement the game, and 
@@ -32,3 +32,8 @@
 ### ·Players of the Game:
       The final users of the product, they want to play the game in an easy and 
       intuitive way.
+      Some of their objectives are:
+         * Playing the game in a easy way whithout having to spend too much time 
+           trying to understand how the application works.
+         * Paying a less amount of money for the application.
+         
