@@ -12,16 +12,20 @@
        from which they allocate funds for the project and administrating 
        the different games developed.
        Some of their objectives are:
-         * The duration of the project should be short and the costs as minimum as possible.
+         * The duration of the project should be short and the costs as minimum
+           as possible.
          * Get the maximum Profit.
-         * Get a application whose architecture can be used in other variants of the game. 
+         * Get a application whose architecture can be used in other variants 
+           of the game. 
 
 
 ### ·Development team of NoGame:
        They are the ones in charge of developing future trivia game that will use 
-       the architecture developed by Trivial Development team as a help in the process.  
+       the architecture developed by Trivial Development team as a help in the 
+       process.  
         Some of their objectives are:
-         * Use that architecture to facilitate the development of new versions of the game.
+         * Use that architecture to facilitate the development of new versions of 
+           the game.
          * Finding the best technological alternatives to implement the game, and 
            communicating them to the Trivial Development team. 
 
