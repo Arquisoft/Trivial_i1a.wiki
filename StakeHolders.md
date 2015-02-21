@@ -34,5 +34,4 @@
       Some of their objectives are:
          * Playing the game in a easy way whithout having to spend too much time 
            trying to understand how the application works.
-         * Paying a less amount of money for the application.
          
