@@ -8,4 +8,4 @@
 
 * Facility to change the parser system, the questions and answers files.
 
-*Facility to change the connection with the database because in the future we want to change the database administrator program.
+* Facility to change the connection with the database because in the future we want to change the database administrator program.
