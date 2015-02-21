@@ -1,9 +1,9 @@
 # **Quality Attributes**
 
-## _Availability _
+## Availability
 * The system must have available all the functionality 24-7(every day at any time).
 
-## _Modifiability_
+## Modifiability
 * Scalability of the system, we probably may do changes in the program.
 
 * Facility to change the parser system, the questions and answers files.
