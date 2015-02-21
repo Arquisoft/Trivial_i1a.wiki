@@ -18,7 +18,6 @@
          * Get a application whose architecture can be used in other variants 
            of the game. 
 
-
 ### ·Development team of NoGame:
        They are the ones in charge of developing future trivia game that will use 
        the architecture developed by Trivial Development team as a help in the 
