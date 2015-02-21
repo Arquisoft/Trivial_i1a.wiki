@@ -5,8 +5,8 @@
 
 ### ·People in charge of NoGame:
        These are the directors of the corporation, in charge of the budget, 
-       from which they allocate
-       funds for the project and administrating the different games developed.
+       from which they allocate funds for the project and administrating 
+       the different games developed.
 
 
 ### ·Development team of NoGame:
