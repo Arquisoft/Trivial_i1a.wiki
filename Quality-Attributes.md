@@ -26,3 +26,17 @@ as possible.
 that try to break into the server or that try to mislead the system.
 
 * The system should be able to avoid DDoS attacks (very important in an application like this one).
+
+## Usability
+* The system must be the most intuitive as possible, in order to help the user to understand its functioning.
+
+* A manual must be available for any user that doesn't understand how to use the system.
+
+## Adaptability
+* The system must work for any operating system.
+
+## Time to market
+* Short development cycle
+
+## Cost-Benefit
+* Null development cost
